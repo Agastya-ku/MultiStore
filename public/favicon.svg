@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="multiStoreGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6D28D9" />
+      <stop offset="35%" stop-color="#8B5CF6" />
+      <stop offset="75%" stop-color="#EC4899" />
+      <stop offset="100%" stop-color="#FB7185" />
+    </linearGradient>
+    <linearGradient id="multiStoreShine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Squircle Base -->
+  <rect width="64" height="64" rx="18" fill="url(#multiStoreGradient)" />
+  <rect width="64" height="64" rx="18" fill="url(#multiStoreShine)" />
+
+  <!-- Shopping Bag Handle -->
+  <path 
+    d="M24 21 C24 16.2 27.6 13 32 13 C36.4 13 40 16.2 40 21" 
+    stroke="#FFFFFF" 
+    stroke-width="3.2" 
+    stroke-linecap="round" 
+    fill="none" 
+  />
+
+  <!-- Shopping Bag Contour -->
+  <path 
+    d="M17 22 H47 C48.8 22 50.2 23.6 49.9 25.4 L46.6 46.4 C46.3 48.2 44.8 49.5 43 49.5 H21 C19.2 49.5 17.7 48.2 17.4 46.4 L14.1 25.4 C13.8 23.6 15.2 22 17 22 Z" 
+    fill="#FFFFFF" 
+    fill-opacity="0.18" 
+    stroke="#FFFFFF" 
+    stroke-width="2.5" 
+    stroke-linejoin="round"
+  />
+
+  <!-- Storefront Awning / Canopy -->
+  <path 
+    d="M16.5 26.5 H47.5 L46.2 32 C45 33.3 42.8 33.3 41.5 32 C40.2 30.8 38.2 30.8 37 32 C35.7 33.3 33.5 33.3 32.2 32 C31 30.8 29 30.8 27.8 32 C26.5 33.3 24.3 33.3 23 32 C21.8 30.8 19.8 30.8 18.5 32 L17.2 26.5 Z" 
+    fill="#FFFFFF" 
+  />
+
+  <!-- Storefront Arched Entrance / Counter -->
+  <path 
+    d="M27.5 49.5 V38.5 C27.5 36 29.5 34 32 34 C34.5 34 36.5 36 36.5 38.5 V49.5" 
+    fill="#FFFFFF" 
+    stroke="#FFFFFF" 
+    stroke-width="1.5"
+    stroke-linecap="round"
+  />
+
+  <!-- Left Shop Window -->
+  <rect x="20" y="36.5" width="4.5" height="6.5" rx="1.5" fill="#FFFFFF" />
+
+  <!-- Right Shop Window -->
+  <rect x="39.5" y="36.5" width="4.5" height="6.5" rx="1.5" fill="#FFFFFF" />
+</svg>
