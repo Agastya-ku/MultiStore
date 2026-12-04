@@ -48,7 +48,7 @@ export const App: React.FC = () => {
     <ErrorBoundary>
       <AuthProvider>
         <AppProvider>
-          <BrowserRouter>
+          <BrowserRouter basename={import.meta.env.BASE_URL}>
             <Routes>
               {/* Authentication Routes */}
               <Route path="/login" element={<LoginPage />} />

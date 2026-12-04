@@ -10,7 +10,7 @@ export const FinalCTA: React.FC = () => {
         {/* Subtle authentic store photo background */}
         <div 
           className="absolute inset-0 bg-cover bg-center opacity-15 mix-blend-luminosity filter blur-[1px]"
-          style={{ backgroundImage: "url('/images/hero_store_ambience.jpg')" }}
+          style={{ backgroundImage: `url('${import.meta.env.BASE_URL}images/hero_store_ambience.jpg')` }}
         ></div>
 
         {/* Purple Gradient Overlay */}

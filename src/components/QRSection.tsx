@@ -55,7 +55,7 @@ export const QRSection: React.FC<QRSectionProps> = () => {
           <div className="lg:col-span-6 space-y-4">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-purple-100 group">
               <img 
-                src="/images/customer_qr_scan.jpg" 
+                src={`${import.meta.env.BASE_URL}images/customer_qr_scan.jpg`} 
                 alt="Customer scanning MultiStore QR standee at Indian grocery counter"
                 className="w-full h-80 sm:h-96 object-cover object-center group-hover:scale-105 transition-transform duration-500"
               />

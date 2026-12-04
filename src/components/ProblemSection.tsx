@@ -93,7 +93,7 @@ export const ProblemSection: React.FC = () => {
           {/* Background Street Photo with Gradient Overlay */}
           <div 
             className="absolute inset-0 bg-cover bg-center opacity-30 mix-blend-luminosity filter blur-[0.5px]"
-            style={{ backgroundImage: "url('/images/neighborhood_street.jpg')" }}
+            style={{ backgroundImage: `url('${import.meta.env.BASE_URL}images/neighborhood_street.jpg')` }}
           ></div>
           
           <div className="absolute inset-0 bg-gradient-to-r from-[#1E0A3C] via-[#2E1065]/95 to-[#1E0A3C]/90"></div>

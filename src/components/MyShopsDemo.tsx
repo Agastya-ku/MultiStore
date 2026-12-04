@@ -58,7 +58,7 @@ export const MyShopsDemo: React.FC<MyShopsDemoProps> = ({ onOpenQrScanner }) => 
             {/* Editorial authentic local shopkeeper photo card */}
             <div className="relative rounded-3xl overflow-hidden shadow-lg border border-purple-100/80 group">
               <img 
-                src="/images/shopkeeper_handover.jpg" 
+                src={`${import.meta.env.BASE_URL}images/shopkeeper_handover.jpg`} 
                 alt="Indian shopkeeper handing sealed parcel to customer"
                 className="w-full h-48 object-cover object-center group-hover:scale-105 transition-transform duration-500"
               />

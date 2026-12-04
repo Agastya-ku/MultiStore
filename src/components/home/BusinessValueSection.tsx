@@ -129,7 +129,7 @@ export const BusinessValueSection: React.FC = () => {
               {/* Main Local Shopkeeper Digital Counter Image */}
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border-2 border-purple-100/90 bg-slate-900 group">
                 <img
-                  src="/images/merchant_digital_counter.jpg"
+                  src={`${import.meta.env.BASE_URL}images/merchant_digital_counter.jpg`}
                   alt="Friendly Indian shopkeeper managing store pre-orders on laptop counter"
                   className="w-full h-[380px] sm:h-[460px] object-cover object-center group-hover:scale-102 transition-transform duration-700"
                   loading="lazy"

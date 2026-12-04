@@ -22,7 +22,7 @@ const CATEGORIES: CategoryItem[] = [
     badgeColor: 'bg-purple-100 text-purple-900 border-purple-200',
     description: 'Fresh groceries, dairy and everyday essentials from nearby shops.',
     ctaText: 'SHOP FRESH',
-    image: '/images/cat_groceries.jpg',
+    image: `${import.meta.env.BASE_URL}images/cat_groceries.jpg`,
     popularItems: ['Milk & Curd', 'Atta & Pulses', 'Spices'],
     link: '/shops'
   },
@@ -33,7 +33,7 @@ const CATEGORIES: CategoryItem[] = [
     badgeColor: 'bg-purple-50 text-purple-800 border-purple-200',
     description: 'Personal care, wellness and everyday essentials from nearby stores.',
     ctaText: 'EXPLORE',
-    image: '/images/cat_wellness.jpg',
+    image: `${import.meta.env.BASE_URL}images/cat_wellness.jpg`,
     popularItems: ['Herbal Soaps', 'Ayurvedic Care', 'Oral Hygiene'],
     link: '/shops'
   },
@@ -44,7 +44,7 @@ const CATEGORIES: CategoryItem[] = [
     badgeColor: 'bg-amber-50 text-amber-900 border-amber-200',
     description: 'Fresh meals, bakery items and local snacks from neighborhood businesses.',
     ctaText: 'ORDER NOW',
-    image: '/images/cat_food_snacks.jpg',
+    image: `${import.meta.env.BASE_URL}images/cat_food_snacks.jpg`,
     popularItems: ['Hot Samosas', 'Fresh Puffs', 'Namkeen'],
     link: '/shops'
   },
@@ -55,7 +55,7 @@ const CATEGORIES: CategoryItem[] = [
     badgeColor: 'bg-rose-50/70 text-purple-900 border-purple-200',
     description: 'Freshly baked pav, sandwich breads, artisanal biscuits and local treats.',
     ctaText: 'DISCOVER',
-    image: '/images/cat_bakery.jpg',
+    image: `${import.meta.env.BASE_URL}images/cat_bakery.jpg`,
     popularItems: ['Fresh Pav', 'Milk Bread', 'Tea Cookies'],
     link: '/shops'
   }
